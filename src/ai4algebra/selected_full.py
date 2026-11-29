@@ -316,6 +316,76 @@ def run(
         raise
 
 
+def fit_bootstrap_policy(
+    boot: SearchReport,
+    tasks: tuple[Problem, ...],
+    catalog: dict[str, Problem],
+    directory: RunDirectory,
+    learner: CandidateDDQN,
+    memory: ReturnMemory,
+    encoder: FeatureEncoder,
+    summary: dict[str, object],
+) -> TracedPolicy:
+    """Fit only verified bootstrap transitions, then reload the frozen checkpoint."""
+    run_id = directory.root.name
+    samples, _, filtered = _collect(boot, catalog, directory, "bootstrap", 0)
+    if not samples or len(samples) != len(boot.attempts) or filtered:
+        raise ValueError("bootstrap did not produce complete validated transitions")
+    assert boot.verdict is not None and boot.certificate is not None
+    clock = len(boot.attempts)
+    published = memory.publish(
+        tuple(s.trace.transition for s in samples),
+        boot.verdict,
+        clock,
+        state_features=tuple(s.sample.decision.state for s in samples),
+        certificate=boot.certificate,
+    )
+    clock += 1
+    directory.put("phase.json", '{"phase":"optimizer"}')
+    updates = _optimize(
+        learner,
+        deque(samples),
+        default_rng(7),
+        TrainingOptions(updates_per_episode=32, batch_size=len(samples)),
+        "warmup",
+    )
+    directory.put(
+        "updates.json",
+        json.dumps([u.model_dump(mode="json") for u in updates], indent=2),
+    )
+    frozen = memory.freeze(clock)
+    directory.put("return-memory.json", frozen.to_json())
+    metadata = CheckpointMetadata(
+        run_id=run_id,
+        policy_digest=learner.policy_digest,
+        corpus_digest=digest_json([p.model_dump(mode="json") for p in tasks]),
+        source_digest=digest_json([p.source.content_digest for p in tasks]),
+        memory_digest=frozen.artifact_digest,
+        memory_cutoff=clock,
+        run_manifest_digest=digest_json(
+            json.loads(directory.path("run.json").read_bytes())
+        ),
+    )
+    checkpoint = learner.save(directory.path("checkpoint.json"), metadata)
+    loaded = CandidateDDQN.load(
+        directory.path("checkpoint.json"),
+        encoder=encoder,
+        expected_metadata=metadata,
+        expected_artifact_digest=checkpoint,
+    )
+    summary.update(
+        {
+            "optimizer_updates": loaded.update_steps,
+            "collected_transitions": len(samples),
+            "published_returns": published,
+            "checkpoint_digest": checkpoint,
+            "memory_digest": frozen.artifact_digest,
+            "memory_cutoff": clock,
+        }
+    )
+    return TracedPolicy(loaded, memory, clock)
+
+
 def _run_owned(
     root: Path, output: Path, *, offline: bool, budget_run: Path | None = None
 ) -> dict[str, object]:
@@ -436,61 +506,8 @@ def _run_owned(
         if boot.status != "verified":
             summary["status"] = "bootstrap_failed"
             return summary
-        samples, _, filtered = _collect(boot, catalog, directory, "bootstrap", 0)
-        if not samples or len(samples) != len(boot.attempts) or filtered:
-            raise ValueError("bootstrap did not produce complete validated transitions")
-        assert boot.verdict is not None and boot.certificate is not None
-        clock = len(boot.attempts)
-        published = memory.publish(
-            tuple(s.trace.transition for s in samples),
-            boot.verdict,
-            clock,
-            state_features=tuple(s.sample.decision.state for s in samples),
-            certificate=boot.certificate,
-        )
-        clock += 1
-        directory.put("phase.json", '{"phase":"optimizer"}')
-        updates = _optimize(
-            learner,
-            deque(samples),
-            default_rng(7),
-            TrainingOptions(updates_per_episode=32, batch_size=len(samples)),
-            "warmup",
-        )
-        directory.put(
-            "updates.json",
-            json.dumps([u.model_dump(mode="json") for u in updates], indent=2),
-        )
-        frozen = memory.freeze(clock)
-        directory.put("return-memory.json", frozen.to_json())
-        metadata = CheckpointMetadata(
-            run_id=run_id,
-            policy_digest=learner.policy_digest,
-            corpus_digest=digest_json([p.model_dump(mode="json") for p in tasks]),
-            source_digest=digest_json([p.source.content_digest for p in tasks]),
-            memory_digest=frozen.artifact_digest,
-            memory_cutoff=clock,
-            run_manifest_digest=digest_json(
-                json.loads(directory.path("run.json").read_bytes())
-            ),
-        )
-        checkpoint = learner.save(directory.path("checkpoint.json"), metadata)
-        loaded = CandidateDDQN.load(
-            directory.path("checkpoint.json"),
-            encoder=encoder,
-            expected_metadata=metadata,
-            expected_artifact_digest=checkpoint,
-        )
-        policy = TracedPolicy(loaded, memory, clock)
-        summary.update(
-            {
-                "optimizer_updates": loaded.update_steps,
-                "collected_transitions": len(samples),
-                "published_returns": published,
-                "checkpoint_digest": checkpoint,
-                "memory_digest": frozen.artifact_digest,
-                "memory_cutoff": clock,
-            }
+        policy = fit_bootstrap_policy(
+            boot, tasks, catalog, directory, learner, memory, encoder, summary
         )
         try:
             final = search(

@@ -1,0 +1,70 @@
+{
+  "repository": "https://github.com/frenzymath/FATE-M",
+  "revision": "4eb33c8ccd0ff058b461cd763cc406509129743f",
+  "sha256": "39c13a39f82bb2f39fc42d0a0efb41c6b0ef16b8194c8c8e0ae281c5cf0276fb",
+  "sampling": "sorted(random.Random(42).sample(range(1, 151), 5))",
+  "cases": [
+    {
+      "id": 7,
+      "name": "commutative_iff_commutator_mem_ker",
+      "binders": [
+        "{G H : Type}",
+        "[Group G]",
+        "[Group H]",
+        "(f : G →* H)"
+      ],
+      "conclusion": "(∀ x y : H, x ∈ f.range ∧ y ∈ f.range → x * y = y * x)\n    ↔ ∀ x y : G, x * y * x⁻¹ * y⁻¹ ∈ f.ker",
+      "informal": "Let $\\phi: G \\rightarrow G^{\\prime}$ be a group homomorphism. Show that $\\phi(G)$ is Abelian if and only if $x y x^{-1} y^{-1} \\in \\operatorname{Ker}(\\phi)$ for all $x, y \\in G$.",
+      "original": "import Mathlib\n\n/--\nLet $\\phi: G \\rightarrow G^{\\prime}$ be a group homomorphism. Show that $\\phi(G)$ is Abelian\nif and only if $x y x^{-1} y^{-1} \\in \\operatorname{Ker}(\\phi)$ for all $x, y \\in G$.\n-/\ntheorem commutative_iff_commutator_mem_ker  {G H : Type} [Group G] [Group H] (f : G →* H) :\n    (∀ x y : H, x ∈ f.range ∧ y ∈ f.range → x * y = y * x)\n    ↔ ∀ x y : G, x * y * x⁻¹ * y⁻¹ ∈ f.ker := by\n  sorry"
+    },
+    {
+      "id": 29,
+      "name": "Subgroup.centralizer_centralizer_centralizer",
+      "binders": [
+        "{G : Type*}",
+        "[Group G]",
+        "(A A₁ A₂ A₃: Subgroup G)",
+        "(h₁ : A₁= Subgroup.centralizer A)",
+        "(h₂ : A₂ = Subgroup.centralizer A₁)",
+        "(h₃ : A₃ = Subgroup.centralizer A₂)"
+      ],
+      "conclusion": "A₁ = A₃",
+      "informal": "Let $A \\leq G$ be a subgroup of $G$. Then $C_G(C_G(C_G(A))) = C_G(A)$.",
+      "original": "import Mathlib\n\n/--\nLet $A \\leq G$ be a subgroup of $G$. Then $C_G(C_G(C_G(A))) = C_G(A)$.\n-/\ntheorem Subgroup.centralizer_centralizer_centralizer {G : Type*} [Group G]\n    (A A₁ A₂ A₃: Subgroup G) (h₁ : A₁= Subgroup.centralizer A)\n    (h₂ : A₂ = Subgroup.centralizer A₁) (h₃ : A₃ = Subgroup.centralizer A₂) : A₁ = A₃ := by\n  sorry"
+    },
+    {
+      "id": 58,
+      "name": "Equiv.Perm.pow_two_isCycle_of_odd",
+      "binders": [
+        "(n : ℕ)",
+        "(f : Equiv.Perm (Fin n))",
+        "(cyc : Equiv.Perm.IsCycle f)",
+        "(oddcyc : Odd (orderOf f))"
+      ],
+      "conclusion": "Equiv.Perm.IsCycle (f ^ 2)",
+      "informal": "Show that if $\\sigma$ is a cycle of odd length, then $\\sigma^{2}$ is a cycle.",
+      "original": "import Mathlib\n\n/--\nShow that if $\\sigma$ is a cycle of odd length, then $\\sigma^{2}$ is a cycle.\n-/\ntheorem Equiv.Perm.pow_two_isCycle_of_odd (n : ℕ) (f : Equiv.Perm (Fin n))\n    (cyc : Equiv.Perm.IsCycle f) (oddcyc : Odd (orderOf f)) : Equiv.Perm.IsCycle (f ^ 2) := by\n  sorry"
+    },
+    {
+      "id": 63,
+      "name": "ringAut_rat_card_eq_one",
+      "binders": [],
+      "conclusion": "Nat.card (RingAut ℚ) = 1",
+      "informal": "Show that $\\operatorname{Aut}(\\mathbb{Q})$ is a group with only a single element.",
+      "original": "import Mathlib\n\n/--\nShow that $\\operatorname{Aut}(\\mathbb{Q})$ is a group with only a single element.\n-/\ntheorem ringAut_rat_card_eq_one : Nat.card (RingAut ℚ) = 1 := by\n  sorry"
+    },
+    {
+      "id": 71,
+      "name": "subgroup_isCyclic_of_isCyclic",
+      "binders": [
+        "{G : Type*}",
+        "[Group G]",
+        "{H : Subgroup G}",
+        "(h : IsCyclic G)"
+      ],
+      "conclusion": "IsCyclic H",
+      "informal": "Prove that every subgroup of a cyclic group is cyclic.",
+      "original": "import Mathlib\n\n/--\nProve that every subgroup of a cyclic group is cyclic.\n-/\ntheorem subgroup_isCyclic_of_isCyclic {G : Type*} [Group G] {H : Subgroup G} (h : IsCyclic G) :\n    IsCyclic H := by\n  sorry"
+    }
+  ]
+}
