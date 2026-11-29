@@ -1,0 +1,20 @@
+{
+  "source": "https://github.com/frenzymath/FATE-M/tree/4eb33c8ccd0ff058b461cd763cc406509129743f",
+  "source_sha256": "39c13a39f82bb2f39fc42d0a0efb41c6b0ef16b8194c8c8e0ae281c5cf0276fb",
+  "source_lean": "4.28.0",
+  "project_lean": "leanprover/lean4:v4.34.0-rc1",
+  "check": "Elaborated isolated, proof-free declarations on the project toolchain; no benchmark theorem or proof was imported into search.",
+  "total_declarations": 150,
+  "declarations_with_errors": [
+    105,
+    141
+  ],
+  "sample_ids": [
+    7,
+    29,
+    58,
+    63,
+    71
+  ],
+  "sample_declarations_with_errors": []
+}

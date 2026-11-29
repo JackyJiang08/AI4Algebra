@@ -1,0 +1,432 @@
+{
+  "run_id": "fatem-api-pilot-20261129",
+  "utc": "2026-11-29T12:14:24.279062+00:00",
+  "sample": [
+    "fatem-7",
+    "fatem-29",
+    "fatem-58",
+    "fatem-63",
+    "fatem-71"
+  ],
+  "config": {
+    "schema_version": 1,
+    "limits": {
+      "schema_version": 1,
+      "max_depth": 3,
+      "max_nodes": 3,
+      "max_candidates": 8,
+      "max_steps": 12,
+      "step_timeout_seconds": 150.0,
+      "task_timeout_seconds": 540.0,
+      "max_input_tokens": 4096,
+      "max_output_tokens": 1536
+    },
+    "provider": "openai",
+    "model": "gpt-6.2-astra",
+    "base_url": "https://api.openai.com/v1",
+    "reasoning_effort": "high",
+    "allow_paid_api": true,
+    "api_budget_usd": "0.50"
+  },
+  "options": {
+    "schema_version": 1,
+    "probes_per_node": 4,
+    "stop_on_closure": false,
+    "verification_reserve_seconds": null,
+    "continuation_reserve_seconds": null,
+    "continuation_probes": 0,
+    "reward_version": "action-cost-v1",
+    "action_cost": 0.01,
+    "verified_reward": 1.0
+  },
+  "logical_budget_run": "fatem-api-pilot-20261129",
+  "provider_opportunities_per_problem": 1,
+  "runtime_files": {
+    "src/ai4algebra/__init__.py": "1b2c176d8afea1891fc72c837b8edaa0dc9bda541a0f893799c227d96f9132f8",
+    "src/ai4algebra/__main__.py": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+    "src/ai4algebra/api_benchmark/__init__.py": "e68f56730fb2e17f9195abb67c682fae089ceee0f5618ba3a042bd70500294dd",
+    "src/ai4algebra/api_benchmark/__main__.py": "e9e9d40be3bc9b7b8692d45444bc60b609871087c38cf031110f3c58a7d646be",
+    "src/ai4algebra/api_benchmark/_http.py": "799738281dbaa3476f2697c413a795938dd1afbad7454c95d4c5eff122f84544",
+    "src/ai4algebra/api_benchmark/_queries.py": "31db6411c00920aa999f352b9a854a56531ccc96c251ebb06445cc13b8ab473c",
+    "src/ai4algebra/api_benchmark/_services.py": "b65b66a8b9a62e3085611daa02d7e7fe4bc9a56a34188fbc0bbc14435760cf29",
+    "src/ai4algebra/api_benchmark/_settings.py": "4f84e8ddd18bec4529a4b74a377f74282707190467a74b97ea8a815ce80696a0",
+    "src/ai4algebra/candidates/__init__.py": "29e06a63697b5fd656a740930a4f45562c9900e04eaa4e3b44418687048f76c4",
+    "src/ai4algebra/candidates/_budget.py": "3c40b20f7ab2234b19d8d2fbb4be2de5b27d10c7b227ebc025c8e7331dc7634b",
+    "src/ai4algebra/candidates/_elementary.py": "1cb8611b543ceaa5c31d5c2ae88482ce0188e8ec3dc130a11146b935ec8ca87e",
+    "src/ai4algebra/candidates/_elementary_signatures.py": "da8ceaa3bfac41b281bcd3654394b76c0c16c02684b0d56bba522362142c0ae8",
+    "src/ai4algebra/candidates/_generator.py": "be000c7283fc3832796a30039a7d8930926b65eab5be6c51bae2ed5952edb0a3",
+    "src/ai4algebra/candidates/_http.py": "d797c060e52b24825e84dfa42076878f2261cd22daba898326c28643c3b58b5b",
+    "src/ai4algebra/candidates/_openai.py": "2ca9d00db90958ec7569fde4a389058153cc78b03b9555b3a34812307c0bf592",
+    "src/ai4algebra/candidates/_proposal.py": "5f14e0b1d751eb2523f693c1b38ef50d0f60384984a022d084c1f86d79cd052d",
+    "src/ai4algebra/candidates/_rules.py": "7d80d5a8f13742dc1db01587ae20d433878d0bfff1878aadfa8b46e2d62a4ae4",
+    "src/ai4algebra/cli.py": "1225a2f71510fd669f2acc50fc710298e13c2bb328c7b546e3e805d5a3d41e53",
+    "src/ai4algebra/config.py": "7c61b784809f2a204ae22f0f5d96bd0e91f0354e21488e301248e80cce72f58b",
+    "src/ai4algebra/contracts.py": "c013aa37fc13ecda53a9361e4f2358b4b9a3532cf93640d02deca9e1824aa1e1",
+    "src/ai4algebra/corpus/__init__.py": "2e27de32afbbd394d3049c45afcb4cba0f9da76cc6e0a7a020a2faa568957f2e",
+    "src/ai4algebra/corpus/stacks.py": "2b7aa51b45beb199f36e4a4f8e560806bcb9db8c406eeecacad24badd0c10b18",
+    "src/ai4algebra/evaluation/__init__.py": "12588512da297e5a0857b4f0f3bf2d527816edffbba640d6902c575454033e40",
+    "src/ai4algebra/fatem_pilot.py": "e67dd1752d2a7796630ba1240d14b3ca392940ce5f277c3d7462a8cec8b7733e",
+    "src/ai4algebra/formalization/__init__.py": "3848b0f7884c58702ce0ebb9e8e5e00a5574d79cf953bbc55d876cf0a30cae9b",
+    "src/ai4algebra/formalization/stacks_premises.py": "df039d22e5c02162dd36de26d1f2cb148021da02680c8c8c6bc002fb34dfe959",
+    "src/ai4algebra/lean_bridge/__init__.py": "bef69e023a7fd0ac33d628ce21e7d07af9f2c2aa9337def3ba1a5cfd700bdd12",
+    "src/ai4algebra/lean_bridge/bridge.py": "d3453bd465a93d12e55c7461be9f87efdb2cb656cf11645ca3dbc7cf0e32bc67",
+    "src/ai4algebra/lean_bridge/protocol.py": "a6ce27375656dc7475be5803bc5f8b2a57bb84ac0bbacd8c575475f61db150ae",
+    "src/ai4algebra/learning/__init__.py": "63637c10cc2f7bae71918e26b967d736a5f944412f98c079f2a349c073b5fc88",
+    "src/ai4algebra/learning/_checkpoint.py": "61c3c0bbc274bd02b441400c244df82ac4b8de608816c6d28796e84992211e2a",
+    "src/ai4algebra/learning/_collection.py": "47eda27fe1eabcd07448ba97dd81fc26576071c3e4623b5bb03c4c786eb812b9",
+    "src/ai4algebra/learning/_learner.py": "1eb5a2f786532e96ef9295925506e2087bbb1fd106f19800be2d42f0c8846268",
+    "src/ai4algebra/learning/_network.py": "0c31bf92542190a142b4cdb3ef949712e817e7ae731d804252c59d001126e206",
+    "src/ai4algebra/learning/_records.py": "c05b2bcf6edcbff7eed920806b6e27b177a8fd606d156f9a78e92ff6e9b8f0bc",
+    "src/ai4algebra/memory/__init__.py": "39aa42f942d01bf2184c919e4429de94866faccc1ed149f03fab5f7bfc65ea48",
+    "src/ai4algebra/memory/_records.py": "cd405d628327833fbe94bb43241b3f0f18dbd3d13cc44bdf32291cc80f1a9b9c",
+    "src/ai4algebra/memory/replay.py": "cde595b85384aa113401cdd88f156223753bcba36841dfa8ef6c989fd2a74ba7",
+    "src/ai4algebra/memory/returns.py": "b2be631fd60bdc84b273f94c197851e03e2f88e42f8566bc0f0c570d3bb1e013",
+    "src/ai4algebra/representation/__init__.py": "558c1b7582b405e66aaef663bf90140035c83184251d56c1c563eadee2b7915e",
+    "src/ai4algebra/representation/_expression.py": "b8d2edc3344fc3cfd8f983c950c28f3a9032dca74e1a3eab8a571fb1ae935cc2",
+    "src/ai4algebra/search/__init__.py": "fb2980e53b554b90938f16e88af0ba453ba2772e1415025fbc756d76fe8b2260",
+    "src/ai4algebra/search/_policy.py": "22bdd92afb4d527fdd9104cfbd1cec70ef01d5e2e4ac0fee543196ed77393c77",
+    "src/ai4algebra/search/_records.py": "3ed1e6d7689bfed110c3c6bc3880fcc4215967d6055433e488eb022cf96bfcdb",
+    "src/ai4algebra/search/_solve.py": "8046ec3ec3ae48463759435cfe784c640343366ba6edbfd1c1cfa81a80ea6e58",
+    "src/ai4algebra/search/_stuck.py": "7d35c687fe2e6dee48b153dd0665297366d69aa2a5531d5a16cc6917472b2bca",
+    "src/ai4algebra/selected_benchmark.py": "9b9c163a7f727ab15b31c3d98697442ff0ead1baff07f1093c11170b148a9e38",
+    "src/ai4algebra/selected_full.py": "6d0a6394117d8c42e3944725ab0a109b1658c4cc21feafd3385152208af1eb9d",
+    "src/ai4algebra/training/__init__.py": "38fe3d462b218a68b6424de4672ec1079f6c3ae9ef450edb8286a12051867f64",
+    "src/ai4algebra/training/_artifacts.py": "2c564bcd2e9ea519f91a0f2cdf17e3e9300b1f9accd17018aadd86902f32628f",
+    "src/ai4algebra/training/_runtime.py": "9427b81401dbbf9ed36c0283f22a7e2653462f6209f0c1b52da8bb8cdcfb279e",
+    "src/ai4algebra/training/_solutions.py": "bab6ce3c5a249867b6ab2fa445ba2683b4a5e41d651ceb1415e509959a67520a",
+    "src/ai4algebra/training/_train.py": "91da6b99935e23c2a7bb4f98130444554430ae920d1cadb8b3f09b6a4f544677",
+    "src/ai4algebra/verification/__init__.py": "e0a6cee627b7a121cf81a24458c1acc5facf8838b17226f6815bb2bdb6970dfb",
+    "src/ai4algebra/verification/_policy.py": "6776f384d3e7bd2aef03e93f788bdb3b52dd1bebd71b86c91878bd809378c3e6",
+    "src/ai4algebra/verification/_verifier.py": "b0bc00640f1ba715f6ed2c43f3dcf6229ba788b6acb046e2734ca0c1a588e59c",
+    "AI4Algebra/Bridge/Main.lean": "6336085a63480ea3e6307ad72d01b8129c95fc154fb2366c9efa92a0f6810b27",
+    "AI4Algebra/Verification/Audit.lean": "cb07a8afb2c6894100f04c31dd8943989ae9f1bec67570faa0a6d906245baf39",
+    "AI4Algebra/Verification/AuditFixture.lean": "e8ca3d51bf64dbb09803ba2c91a7919838712b9681b164144a7538b3a07dfce0",
+    "AI4Algebra/Verification/GoldFixture.lean": "9a0d7dfb9ad342c60573190bad16db805e21deb5d6d569c6194c5cbfe67cd991",
+    "AI4Algebra/Verification/Main.lean": "faed3284704942dbb700fc53d5d9cc1ac04b0673f0bb42b5dd9c0708e8b27540",
+    "AI4Algebra/Verification/Replay.lean": "6b6eb328768f76afd34c9e7702bb4ab0caced540f48f824e5a36e955e37c045f",
+    "lean-toolchain": "cdbc6c372a2b37ad94430a6cec69cedfa4d36f255bfd968773fd91bf7a1746bf",
+    "lakefile.toml": "bbb649b98b7d07900e8a9c9b81c9b6142d6bb772cc47fb00a84794216328f6de",
+    "lake-manifest.json": "4ca4c6e5d59d6aa80ad2c58e57ab51a29ede1e89dc94e48dd386bec7762cb083",
+    "AI4Algebra/Benchmarks/SelectedDefinitions.lean": "6e345400288b89f52b1ea501c5ff80563ff89288f466acb45b273bcdec8d6254",
+    ".lake/build/lib/lean/AI4Algebra/Benchmarks/SelectedDefinitions.olean": "86110cdef03f3e817c371c6bdc3d87c100c7c0b793cf13ccb681c9fd45c814e3"
+  },
+  "problems": [
+    {
+      "schema_version": 1,
+      "task_id": "zmod3-order-warmup",
+      "source": {
+        "schema_version": 1,
+        "kind": "authored-fixture",
+        "source_id": "zmod3-order-warmup",
+        "revision": "1",
+        "location": "data/selected/zmod3-warmup.md",
+        "content_digest": "aa97252b9656f8de9aac58714c808b95561a5e26763c49ef18ab01d1d813a306",
+        "attribution": "AI4Algebra authored bootstrap exercise",
+        "license_ref": "Repository license"
+      },
+      "informal_statement": "Prove that the additive order of 1 in Z/3Z is 3.",
+      "family_id": "selected-exercise-11",
+      "split": "train",
+      "imports": [
+        "Mathlib.Data.ZMod.Basic"
+      ],
+      "lean_name": "AI4Algebra.Benchmarks.SelectedAttempt.zmod3_warmup",
+      "lean_statement": "addOrderOf (1 : ZMod 3) = 3",
+      "mapping_evidence_id": "zmod3-order-review",
+      "universes": [],
+      "binders": [],
+      "statement_digest": "6655a91a0adfc3c6a26f41b16b3954fe16f3631ffefd4137e92aeb020c3d0268"
+    },
+    {
+      "schema_version": 1,
+      "task_id": "fatem-7",
+      "source": {
+        "schema_version": 1,
+        "kind": "external-benchmark",
+        "source_id": "fatem-7",
+        "revision": "4eb33c8ccd0ff058b461cd763cc406509129743f",
+        "location": "configs/fatem-pilot.json",
+        "content_digest": "4a5856ecaa5168770d1fdb92b39f044101daabcb6002e1cebf95293ced5fccc9",
+        "attribution": "FrenzyMath, FATE-M",
+        "license_ref": "MIT, Copyright 2025 FrenzyMath"
+      },
+      "informal_statement": "Let $\\phi: G \\rightarrow G^{\\prime}$ be a group homomorphism. Show that $\\phi(G)$ is Abelian if and only if $x y x^{-1} y^{-1} \\in \\operatorname{Ker}(\\phi)$ for all $x, y \\in G$.",
+      "family_id": "fatem",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "lean_name": "AI4Algebra.FATE.p7",
+      "lean_statement": "(\u2200 x y : H, x \u2208 f.range \u2227 y \u2208 f.range \u2192 x * y = y * x)\n    \u2194 \u2200 x y : G, x * y * x\u207b\u00b9 * y\u207b\u00b9 \u2208 f.ker",
+      "mapping_evidence_id": "fatem-7",
+      "universes": [],
+      "binders": [
+        "{G H : Type}",
+        "[Group G]",
+        "[Group H]",
+        "(f : G \u2192* H)"
+      ],
+      "statement_digest": "b6d13c62d57199ebde26d2706a0d295d83a6a5000c788533bc589669403f5777"
+    },
+    {
+      "schema_version": 1,
+      "task_id": "fatem-29",
+      "source": {
+        "schema_version": 1,
+        "kind": "external-benchmark",
+        "source_id": "fatem-29",
+        "revision": "4eb33c8ccd0ff058b461cd763cc406509129743f",
+        "location": "configs/fatem-pilot.json",
+        "content_digest": "4a5856ecaa5168770d1fdb92b39f044101daabcb6002e1cebf95293ced5fccc9",
+        "attribution": "FrenzyMath, FATE-M",
+        "license_ref": "MIT, Copyright 2025 FrenzyMath"
+      },
+      "informal_statement": "Let $A \\leq G$ be a subgroup of $G$. Then $C_G(C_G(C_G(A))) = C_G(A)$.",
+      "family_id": "fatem",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "lean_name": "AI4Algebra.FATE.p29",
+      "lean_statement": "A\u2081 = A\u2083",
+      "mapping_evidence_id": "fatem-29",
+      "universes": [],
+      "binders": [
+        "{G : Type*}",
+        "[Group G]",
+        "(A A\u2081 A\u2082 A\u2083: Subgroup G)",
+        "(h\u2081 : A\u2081= Subgroup.centralizer A)",
+        "(h\u2082 : A\u2082 = Subgroup.centralizer A\u2081)",
+        "(h\u2083 : A\u2083 = Subgroup.centralizer A\u2082)"
+      ],
+      "statement_digest": "ac96087a8229d666b4d1c8dbd029810b2dcf1df586ee9021fa11b718135045f7"
+    },
+    {
+      "schema_version": 1,
+      "task_id": "fatem-58",
+      "source": {
+        "schema_version": 1,
+        "kind": "external-benchmark",
+        "source_id": "fatem-58",
+        "revision": "4eb33c8ccd0ff058b461cd763cc406509129743f",
+        "location": "configs/fatem-pilot.json",
+        "content_digest": "4a5856ecaa5168770d1fdb92b39f044101daabcb6002e1cebf95293ced5fccc9",
+        "attribution": "FrenzyMath, FATE-M",
+        "license_ref": "MIT, Copyright 2025 FrenzyMath"
+      },
+      "informal_statement": "Show that if $\\sigma$ is a cycle of odd length, then $\\sigma^{2}$ is a cycle.",
+      "family_id": "fatem",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "lean_name": "AI4Algebra.FATE.p58",
+      "lean_statement": "Equiv.Perm.IsCycle (f ^ 2)",
+      "mapping_evidence_id": "fatem-58",
+      "universes": [],
+      "binders": [
+        "(n : \u2115)",
+        "(f : Equiv.Perm (Fin n))",
+        "(cyc : Equiv.Perm.IsCycle f)",
+        "(oddcyc : Odd (orderOf f))"
+      ],
+      "statement_digest": "b15f3ecb9b563eb83098c1fd2fc6263b566b4f5dd4d6d490af82621ad61bee4c"
+    },
+    {
+      "schema_version": 1,
+      "task_id": "fatem-63",
+      "source": {
+        "schema_version": 1,
+        "kind": "external-benchmark",
+        "source_id": "fatem-63",
+        "revision": "4eb33c8ccd0ff058b461cd763cc406509129743f",
+        "location": "configs/fatem-pilot.json",
+        "content_digest": "4a5856ecaa5168770d1fdb92b39f044101daabcb6002e1cebf95293ced5fccc9",
+        "attribution": "FrenzyMath, FATE-M",
+        "license_ref": "MIT, Copyright 2025 FrenzyMath"
+      },
+      "informal_statement": "Show that $\\operatorname{Aut}(\\mathbb{Q})$ is a group with only a single element.",
+      "family_id": "fatem",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "lean_name": "AI4Algebra.FATE.p63",
+      "lean_statement": "Nat.card (RingAut \u211a) = 1",
+      "mapping_evidence_id": "fatem-63",
+      "universes": [],
+      "binders": [],
+      "statement_digest": "e2dac948d4bf869696d05a640c9aa1df051d61a04a06ad4ada3524b791e52114"
+    },
+    {
+      "schema_version": 1,
+      "task_id": "fatem-71",
+      "source": {
+        "schema_version": 1,
+        "kind": "external-benchmark",
+        "source_id": "fatem-71",
+        "revision": "4eb33c8ccd0ff058b461cd763cc406509129743f",
+        "location": "configs/fatem-pilot.json",
+        "content_digest": "4a5856ecaa5168770d1fdb92b39f044101daabcb6002e1cebf95293ced5fccc9",
+        "attribution": "FrenzyMath, FATE-M",
+        "license_ref": "MIT, Copyright 2025 FrenzyMath"
+      },
+      "informal_statement": "Prove that every subgroup of a cyclic group is cyclic.",
+      "family_id": "fatem",
+      "split": "test",
+      "imports": [
+        "Mathlib"
+      ],
+      "lean_name": "AI4Algebra.FATE.p71",
+      "lean_statement": "IsCyclic H",
+      "mapping_evidence_id": "fatem-71",
+      "universes": [],
+      "binders": [
+        "{G : Type*}",
+        "[Group G]",
+        "{H : Subgroup G}",
+        "(h : IsCyclic G)"
+      ],
+      "statement_digest": "c769293aa3089a5174033472a9432b325043b9b98cabf42f4fcf08bcbe96c5e8"
+    }
+  ],
+  "policies": [
+    {
+      "schema_version": 1,
+      "task_id": "zmod3-order-warmup",
+      "statement_digest": "6655a91a0adfc3c6a26f41b16b3954fe16f3631ffefd4137e92aeb020c3d0268",
+      "allowed_imports": [
+        "Mathlib.Data.ZMod.Basic"
+      ],
+      "allowed_declarations": [
+        "addOrderOf_eq_iff",
+        "Nat.zero_lt_succ"
+      ],
+      "forbidden_declarations": [
+        "ZMod.addOrderOf_coe",
+        "ZMod.addOrderOf_coe'",
+        "ZMod.addOrderOf_one",
+        "addOrderOf_nsmul",
+        "addOrderOf_nsmul'",
+        "IsOfFinAddOrder.addOrderOf_nsmul",
+        "AI4Algebra.Benchmarks.Gold.Selected.exercise11"
+      ],
+      "forbidden_imports": [
+        "AI4Algebra.Benchmarks.Gold"
+      ],
+      "bundle_digest": "6e23f1036412249dd017e33989ce36c0c090578193fbc493c0edf6669719f38a",
+      "eligibility_digest": "d18d6deed807b6e0073459b5e0a4fae75351f2d9a8be537e650634cf25c38490",
+      "policy_digest": "6e23f1036412249dd017e33989ce36c0c090578193fbc493c0edf6669719f38a"
+    },
+    {
+      "schema_version": 1,
+      "task_id": "fatem-7",
+      "statement_digest": "b6d13c62d57199ebde26d2706a0d295d83a6a5000c788533bc589669403f5777",
+      "allowed_imports": [
+        "Mathlib"
+      ],
+      "allowed_declarations": [
+        "addOrderOf_eq_iff",
+        "Nat.zero_lt_succ"
+      ],
+      "forbidden_declarations": [
+        "commutative_iff_commutator_mem_ker"
+      ],
+      "forbidden_imports": [
+        "AI4Algebra.Benchmarks.Gold",
+        "FATEM"
+      ],
+      "bundle_digest": "6e23f1036412249dd017e33989ce36c0c090578193fbc493c0edf6669719f38a",
+      "eligibility_digest": "fde2e15562ad14bf2c551495f00b6d890faebcb093abf27641037e07bb83a557",
+      "policy_digest": "6e23f1036412249dd017e33989ce36c0c090578193fbc493c0edf6669719f38a"
+    },
+    {
+      "schema_version": 1,
+      "task_id": "fatem-29",
+      "statement_digest": "ac96087a8229d666b4d1c8dbd029810b2dcf1df586ee9021fa11b718135045f7",
+      "allowed_imports": [
+        "Mathlib"
+      ],
+      "allowed_declarations": [
+        "addOrderOf_eq_iff",
+        "Nat.zero_lt_succ"
+      ],
+      "forbidden_declarations": [
+        "Subgroup.centralizer_centralizer_centralizer"
+      ],
+      "forbidden_imports": [
+        "AI4Algebra.Benchmarks.Gold",
+        "FATEM"
+      ],
+      "bundle_digest": "6e23f1036412249dd017e33989ce36c0c090578193fbc493c0edf6669719f38a",
+      "eligibility_digest": "41ea658c65aae18e56d01e64ac2c42ae4a07b5fffe0dc1cbc13e9e44e43a9e08",
+      "policy_digest": "6e23f1036412249dd017e33989ce36c0c090578193fbc493c0edf6669719f38a"
+    },
+    {
+      "schema_version": 1,
+      "task_id": "fatem-58",
+      "statement_digest": "b15f3ecb9b563eb83098c1fd2fc6263b566b4f5dd4d6d490af82621ad61bee4c",
+      "allowed_imports": [
+        "Mathlib"
+      ],
+      "allowed_declarations": [
+        "addOrderOf_eq_iff",
+        "Nat.zero_lt_succ"
+      ],
+      "forbidden_declarations": [
+        "Equiv.Perm.pow_two_isCycle_of_odd"
+      ],
+      "forbidden_imports": [
+        "AI4Algebra.Benchmarks.Gold",
+        "FATEM"
+      ],
+      "bundle_digest": "6e23f1036412249dd017e33989ce36c0c090578193fbc493c0edf6669719f38a",
+      "eligibility_digest": "28d8ccb50a41b220a6c6a0c313a87a6e896d346bb659945d8c217a5fdbb6534c",
+      "policy_digest": "6e23f1036412249dd017e33989ce36c0c090578193fbc493c0edf6669719f38a"
+    },
+    {
+      "schema_version": 1,
+      "task_id": "fatem-63",
+      "statement_digest": "e2dac948d4bf869696d05a640c9aa1df051d61a04a06ad4ada3524b791e52114",
+      "allowed_imports": [
+        "Mathlib"
+      ],
+      "allowed_declarations": [
+        "addOrderOf_eq_iff",
+        "Nat.zero_lt_succ"
+      ],
+      "forbidden_declarations": [
+        "ringAut_rat_card_eq_one"
+      ],
+      "forbidden_imports": [
+        "AI4Algebra.Benchmarks.Gold",
+        "FATEM"
+      ],
+      "bundle_digest": "6e23f1036412249dd017e33989ce36c0c090578193fbc493c0edf6669719f38a",
+      "eligibility_digest": "068eee0dcce75a0304b0c1f8d9f854a2847a904f5293b350261c7825d8bf760f",
+      "policy_digest": "6e23f1036412249dd017e33989ce36c0c090578193fbc493c0edf6669719f38a"
+    },
+    {
+      "schema_version": 1,
+      "task_id": "fatem-71",
+      "statement_digest": "c769293aa3089a5174033472a9432b325043b9b98cabf42f4fcf08bcbe96c5e8",
+      "allowed_imports": [
+        "Mathlib"
+      ],
+      "allowed_declarations": [
+        "addOrderOf_eq_iff",
+        "Nat.zero_lt_succ"
+      ],
+      "forbidden_declarations": [
+        "subgroup_isCyclic_of_isCyclic"
+      ],
+      "forbidden_imports": [
+        "AI4Algebra.Benchmarks.Gold",
+        "FATEM"
+      ],
+      "bundle_digest": "6e23f1036412249dd017e33989ce36c0c090578193fbc493c0edf6669719f38a",
+      "eligibility_digest": "493716c9805429788f709779750565394af6f1d92c9215db6ad4f5cd00f9d483",
+      "policy_digest": "6e23f1036412249dd017e33989ce36c0c090578193fbc493c0edf6669719f38a"
+    }
+  ]
+}

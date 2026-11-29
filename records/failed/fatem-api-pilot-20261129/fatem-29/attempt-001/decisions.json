@@ -1,0 +1,32 @@
+[
+  {
+    "episode_id": "fatem-api-pilot-20261129-fatem-29",
+    "cutoff": 3,
+    "state_digest": "8cff4a8dafce79df7e330be9e776efda52cb9e11ecaef6d76d148bf8ec608e7a",
+    "eligible_count": 2,
+    "q_values": {
+      "6b4bb240dea5a22394bf29c1a3caebbd131a579d65a860077b5f53c5ff28700a": 0.21414421357972874,
+      "892433d7a4e43dbf6ef9254dcadb5f2a9e19f3977dff2fb8312ffb709b8b455b": 0.21954913256587602
+    },
+    "return_matches": {},
+    "blended_scores": {
+      "6b4bb240dea5a22394bf29c1a3caebbd131a579d65a860077b5f53c5ff28700a": 0.21414421357972874,
+      "892433d7a4e43dbf6ef9254dcadb5f2a9e19f3977dff2fb8312ffb709b8b455b": 0.21954913256587602
+    },
+    "chosen_candidate_id": "892433d7a4e43dbf6ef9254dcadb5f2a9e19f3977dff2fb8312ffb709b8b455b"
+  },
+  {
+    "episode_id": "fatem-api-pilot-20261129-fatem-29",
+    "cutoff": 3,
+    "state_digest": "8cff4a8dafce79df7e330be9e776efda52cb9e11ecaef6d76d148bf8ec608e7a",
+    "eligible_count": 1,
+    "q_values": {
+      "6b4bb240dea5a22394bf29c1a3caebbd131a579d65a860077b5f53c5ff28700a": 0.20910884027914411
+    },
+    "return_matches": {},
+    "blended_scores": {
+      "6b4bb240dea5a22394bf29c1a3caebbd131a579d65a860077b5f53c5ff28700a": 0.20910884027914411
+    },
+    "chosen_candidate_id": "6b4bb240dea5a22394bf29c1a3caebbd131a579d65a860077b5f53c5ff28700a"
+  }
+]

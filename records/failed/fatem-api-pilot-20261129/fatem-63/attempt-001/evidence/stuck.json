@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "task_id": "fatem-63",
+  "lean_name": "AI4Algebra.FATE.p63",
+  "statement_digest": "e2dac948d4bf869696d05a640c9aa1df051d61a04a06ad4ada3524b791e52114",
+  "episode_id": "fatem-api-pilot-20261129-fatem-63",
+  "mode": "best_first",
+  "policy_name": "ddqn_retrieval",
+  "status": "budget_exhausted",
+  "reason": "probe_limit",
+  "diagnostics": [],
+  "budget": {
+    "limits": {
+      "schema_version": 1,
+      "max_depth": 3,
+      "max_nodes": 3,
+      "max_candidates": 8,
+      "max_steps": 12,
+      "step_timeout_seconds": 150.0,
+      "task_timeout_seconds": 540.0,
+      "max_input_tokens": 4096,
+      "max_output_tokens": 1536
+    },
+    "reasons": [
+      "probe_limit"
+    ],
+    "work": {
+      "schema_version": 1,
+      "opens": 1,
+      "nodes_expanded": 1,
+      "generation_calls": 1,
+      "continuation_generations": 0,
+      "probe_calls": 4,
+      "action_calls": 0,
+      "recovery_calls": 0,
+      "reused_probes": 0,
+      "selected_actions": 0,
+      "verifier_calls": 0,
+      "provider_requests": 1,
+      "token_count_requests": 1,
+      "elapsed_seconds": 132.19957650000015
+    },
+    "step_calls": 4,
+    "remaining_step_calls": 8
+  },
+  "last_observation": {
+    "node_id": "n0",
+    "depth": 0,
+    "state_digest": "c01ecf8d3be1dbcaeed7179e993df8cdcf62b36f7cd691889868fcc4bafb5576",
+    "prefix_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "path_tactics": [],
+    "unresolved_goals": [
+      {
+        "goal_id": "g0",
+        "target": "Nat.card (RingAut ℚ) = 1",
+        "hypotheses": []
+      }
+    ]
+  },
+  "last_visited": {
+    "node_id": "n0",
+    "depth": 0,
+    "state_digest": "c01ecf8d3be1dbcaeed7179e993df8cdcf62b36f7cd691889868fcc4bafb5576",
+    "prefix_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "path_tactics": [],
+    "unresolved_goals": [
+      {
+        "goal_id": "g0",
+        "target": "Nat.card (RingAut ℚ) = 1",
+        "hypotheses": []
+      }
+    ]
+  },
+  "frontier": [],
+  "cutoffs": [],
+  "attempted_candidates": {
+    "selected_actions": [],
+    "applicability_probes": [
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "decide",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "b0a1545275a929605b4d60a083d2bc9b922aaf1598b5992b65026c94486728aa"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "Tactic `decide` failed for proposition\n  Nat.card (RingAut ℚ) = 1\nbecause its `Decidable` instance\n  instDecidableEqNat (Nat.card (RingAut ℚ)) 1\ndid not reduce to `isTrue` or `isFalse`.\n\nAfter unfolding the instances `instDecidableEqNat`, `Classical.propDecidable`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance\n  match h : (Nat.card (RingAut ℚ)).beq 1 with\n  | true => isTrue ⋯\n  | false => isFalse ⋯"
+        ]
+      },
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "simp_only",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [
+            "Nat.zero_lt_succ",
+            "addOrderOf_eq_iff"
+          ],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "9d5702121b07b3df290eb095eb14bf52149f014a8c517cac097328499ba27d3e"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "`simp` made no progress"
+        ]
+      },
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "rewrite",
+          "goal_id": "g0",
+          "lemma": "addOrderOf_eq_iff",
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "f6381ac3d0e8b0a4162045a23983a5b56ce61f35428f73b01d38d608e45ba562"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  addOrderOf ?m.9 = ?m.10\nin the target expression\n  Nat.card (RingAut ℚ) = 1\n\n⊢ Nat.card (RingAut ℚ) = 1"
+        ]
+      },
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "assumption",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "3d8c948329b92d5c30f84c310b8cc7225e51901585baec7e053d2dfae6ace3a1"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "Tactic `assumption` failed\n\n⊢ Nat.card (RingAut ℚ) = 1"
+        ]
+      }
+    ]
+  }
+}

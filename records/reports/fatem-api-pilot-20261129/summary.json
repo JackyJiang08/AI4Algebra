@@ -1,0 +1,125 @@
+{
+  "status": "started",
+  "outcomes": [
+    {
+      "task_id": "fatem-7",
+      "status": "budget_exhausted",
+      "reason": "probe_limit",
+      "q_decisions": 1,
+      "return_matches": 0,
+      "provider_statuses": [
+        "ok",
+        "not_requested"
+      ],
+      "work": {
+        "schema_version": 1,
+        "opens": 1,
+        "nodes_expanded": 2,
+        "generation_calls": 2,
+        "continuation_generations": 0,
+        "probe_calls": 8,
+        "action_calls": 0,
+        "recovery_calls": 0,
+        "reused_probes": 1,
+        "selected_actions": 1,
+        "verifier_calls": 0,
+        "provider_requests": 1,
+        "token_count_requests": 1,
+        "elapsed_seconds": 220.41999790000045
+      }
+    },
+    {
+      "task_id": "fatem-29",
+      "status": "budget_exhausted",
+      "reason": "probe_limit",
+      "q_decisions": 2,
+      "return_matches": 0,
+      "provider_statuses": [
+        "ok",
+        "not_requested",
+        "not_requested"
+      ],
+      "work": {
+        "schema_version": 1,
+        "opens": 1,
+        "nodes_expanded": 3,
+        "generation_calls": 3,
+        "continuation_generations": 0,
+        "probe_calls": 12,
+        "action_calls": 0,
+        "recovery_calls": 0,
+        "reused_probes": 2,
+        "selected_actions": 2,
+        "verifier_calls": 0,
+        "provider_requests": 1,
+        "token_count_requests": 1,
+        "elapsed_seconds": 330.86648140000034
+      }
+    },
+    {
+      "task_id": "fatem-58",
+      "status": "budget_exhausted",
+      "reason": "probe_limit",
+      "q_decisions": 1,
+      "return_matches": 0,
+      "provider_statuses": [
+        "ok",
+        "not_requested"
+      ],
+      "work": {
+        "schema_version": 1,
+        "opens": 1,
+        "nodes_expanded": 2,
+        "generation_calls": 2,
+        "continuation_generations": 0,
+        "probe_calls": 8,
+        "action_calls": 0,
+        "recovery_calls": 0,
+        "reused_probes": 1,
+        "selected_actions": 1,
+        "verifier_calls": 0,
+        "provider_requests": 1,
+        "token_count_requests": 1,
+        "elapsed_seconds": 226.51040360000025
+      }
+    },
+    {
+      "task_id": "fatem-63",
+      "status": "budget_exhausted",
+      "reason": "probe_limit",
+      "q_decisions": 0,
+      "return_matches": 0,
+      "provider_statuses": [
+        "ok"
+      ],
+      "work": {
+        "schema_version": 1,
+        "opens": 1,
+        "nodes_expanded": 1,
+        "generation_calls": 1,
+        "continuation_generations": 0,
+        "probe_calls": 4,
+        "action_calls": 0,
+        "recovery_calls": 0,
+        "reused_probes": 0,
+        "selected_actions": 0,
+        "verifier_calls": 0,
+        "provider_requests": 1,
+        "token_count_requests": 1,
+        "elapsed_seconds": 132.19957650000015
+      }
+    }
+  ],
+  "sample_size": 5,
+  "api": {
+    "settled_usd": "0.098488",
+    "outstanding_usd": "0",
+    "reserved_requests": 4
+  },
+  "optimizer_updates": 32,
+  "collected_transitions": 2,
+  "published_returns": 2,
+  "checkpoint_digest": "d3058f70c43d3c15891366820840482c090895a4921e3e23dcb8057ba5f0b190",
+  "memory_digest": "b73ac3d3d4ede95e6a32432b4873ec3bf674d86aa909b3342319fe59be0f768c",
+  "memory_cutoff": 3
+}

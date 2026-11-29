@@ -1,0 +1,16 @@
+[
+  {
+    "episode_id": "fatem-api-pilot-20261129-fatem-7",
+    "cutoff": 3,
+    "state_digest": "8c66544e69fd5433bad8117f3742df984feea6a2f5d42f918016f5337e4efdf2",
+    "eligible_count": 1,
+    "q_values": {
+      "98bf596d17f4d3975a3d6d7fd8854f9454101049e8982effa3a33ba95eae7fd9": 0.21904743102484744
+    },
+    "return_matches": {},
+    "blended_scores": {
+      "98bf596d17f4d3975a3d6d7fd8854f9454101049e8982effa3a33ba95eae7fd9": 0.21904743102484744
+    },
+    "chosen_candidate_id": "98bf596d17f4d3975a3d6d7fd8854f9454101049e8982effa3a33ba95eae7fd9"
+  }
+]

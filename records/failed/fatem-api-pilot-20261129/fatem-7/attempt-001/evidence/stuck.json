@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "task_id": "fatem-7",
+  "lean_name": "AI4Algebra.FATE.p7",
+  "statement_digest": "b6d13c62d57199ebde26d2706a0d295d83a6a5000c788533bc589669403f5777",
+  "episode_id": "fatem-api-pilot-20261129-fatem-7",
+  "mode": "best_first",
+  "policy_name": "ddqn_retrieval",
+  "status": "budget_exhausted",
+  "reason": "probe_limit",
+  "diagnostics": [],
+  "budget": {
+    "limits": {
+      "schema_version": 1,
+      "max_depth": 3,
+      "max_nodes": 3,
+      "max_candidates": 8,
+      "max_steps": 12,
+      "step_timeout_seconds": 150.0,
+      "task_timeout_seconds": 540.0,
+      "max_input_tokens": 4096,
+      "max_output_tokens": 1536
+    },
+    "reasons": [
+      "probe_limit"
+    ],
+    "work": {
+      "schema_version": 1,
+      "opens": 1,
+      "nodes_expanded": 2,
+      "generation_calls": 2,
+      "continuation_generations": 0,
+      "probe_calls": 8,
+      "action_calls": 0,
+      "recovery_calls": 0,
+      "reused_probes": 1,
+      "selected_actions": 1,
+      "verifier_calls": 0,
+      "provider_requests": 1,
+      "token_count_requests": 1,
+      "elapsed_seconds": 220.41999790000045
+    },
+    "step_calls": 8,
+    "remaining_step_calls": 4
+  },
+  "last_observation": {
+    "node_id": "n1",
+    "depth": 1,
+    "state_digest": "f7546edc490dfca5479eae8b2cb3a922d76fdff25c4090bb736ea2c750009eca",
+    "prefix_digest": "0cfa46639aec5130e90913464f3faee741a784a3f3d4d8206dcc58f0e0050000",
+    "path_tactics": [
+      {
+        "schema_version": 1,
+        "operation": "constructor",
+        "goal_id": "g0",
+        "lemma": null,
+        "local_id": null,
+        "arguments": [],
+        "direction": "forward",
+        "location": null,
+        "simp_lemmas": [],
+        "provenance": "openai",
+        "generator_version": "typed-v2",
+        "candidate_id": "98bf596d17f4d3975a3d6d7fd8854f9454101049e8982effa3a33ba95eae7fd9"
+      }
+    ],
+    "unresolved_goals": [
+      {
+        "goal_id": "g0",
+        "target": "(∀ (x y : H), x ∈ f.range ∧ y ∈ f.range → x * y = y * x) → ∀ (x y : G), x * y * x⁻¹ * y⁻¹ ∈ f.ker",
+        "hypotheses": [
+          {
+            "local_id": "l0",
+            "binder_kind": "implicit",
+            "name": "G",
+            "type_text": "Type"
+          },
+          {
+            "local_id": "l1",
+            "binder_kind": "implicit",
+            "name": "H",
+            "type_text": "Type"
+          },
+          {
+            "local_id": "l2",
+            "binder_kind": "instance",
+            "name": "inst",
+            "type_text": "Group G"
+          },
+          {
+            "local_id": "l3",
+            "binder_kind": "instance",
+            "name": "inst",
+            "type_text": "Group H"
+          },
+          {
+            "local_id": "l4",
+            "binder_kind": "explicit",
+            "name": "f",
+            "type_text": "G →* H"
+          }
+        ]
+      },
+      {
+        "goal_id": "g1",
+        "target": "(∀ (x y : G), x * y * x⁻¹ * y⁻¹ ∈ f.ker) → ∀ (x y : H), x ∈ f.range ∧ y ∈ f.range → x * y = y * x",
+        "hypotheses": [
+          {
+            "local_id": "l0",
+            "binder_kind": "implicit",
+            "name": "G",
+            "type_text": "Type"
+          },
+          {
+            "local_id": "l1",
+            "binder_kind": "implicit",
+            "name": "H",
+            "type_text": "Type"
+          },
+          {
+            "local_id": "l2",
+            "binder_kind": "instance",
+            "name": "inst",
+            "type_text": "Group G"
+          },
+          {
+            "local_id": "l3",
+            "binder_kind": "instance",
+            "name": "inst",
+            "type_text": "Group H"
+          },
+          {
+            "local_id": "l4",
+            "binder_kind": "explicit",
+            "name": "f",
+            "type_text": "G →* H"
+          }
+        ]
+      }
+    ]
+  },
+  "last_visited": {
+    "node_id": "n1",
+    "depth": 1,
+    "state_digest": "f7546edc490dfca5479eae8b2cb3a922d76fdff25c4090bb736ea2c750009eca",
+    "prefix_digest": "0cfa46639aec5130e90913464f3faee741a784a3f3d4d8206dcc58f0e0050000",
+    "path_tactics": [
+      {
+        "schema_version": 1,
+        "operation": "constructor",
+        "goal_id": "g0",
+        "lemma": null,
+        "local_id": null,
+        "arguments": [],
+        "direction": "forward",
+        "location": null,
+        "simp_lemmas": [],
+        "provenance": "openai",
+        "generator_version": "typed-v2",
+        "candidate_id": "98bf596d17f4d3975a3d6d7fd8854f9454101049e8982effa3a33ba95eae7fd9"
+      }
+    ],
+    "unresolved_goals": [
+      {
+        "goal_id": "g0",
+        "target": "(∀ (x y : H), x ∈ f.range ∧ y ∈ f.range → x * y = y * x) → ∀ (x y : G), x * y * x⁻¹ * y⁻¹ ∈ f.ker",
+        "hypotheses": [
+          {
+            "local_id": "l0",
+            "binder_kind": "implicit",
+            "name": "G",
+            "type_text": "Type"
+          },
+          {
+            "local_id": "l1",
+            "binder_kind": "implicit",
+            "name": "H",
+            "type_text": "Type"
+          },
+          {
+            "local_id": "l2",
+            "binder_kind": "instance",
+            "name": "inst",
+            "type_text": "Group G"
+          },
+          {
+            "local_id": "l3",
+            "binder_kind": "instance",
+            "name": "inst",
+            "type_text": "Group H"
+          },
+          {
+            "local_id": "l4",
+            "binder_kind": "explicit",
+            "name": "f",
+            "type_text": "G →* H"
+          }
+        ]
+      },
+      {
+        "goal_id": "g1",
+        "target": "(∀ (x y : G), x * y * x⁻¹ * y⁻¹ ∈ f.ker) → ∀ (x y : H), x ∈ f.range ∧ y ∈ f.range → x * y = y * x",
+        "hypotheses": [
+          {
+            "local_id": "l0",
+            "binder_kind": "implicit",
+            "name": "G",
+            "type_text": "Type"
+          },
+          {
+            "local_id": "l1",
+            "binder_kind": "implicit",
+            "name": "H",
+            "type_text": "Type"
+          },
+          {
+            "local_id": "l2",
+            "binder_kind": "instance",
+            "name": "inst",
+            "type_text": "Group G"
+          },
+          {
+            "local_id": "l3",
+            "binder_kind": "instance",
+            "name": "inst",
+            "type_text": "Group H"
+          },
+          {
+            "local_id": "l4",
+            "binder_kind": "explicit",
+            "name": "f",
+            "type_text": "G →* H"
+          }
+        ]
+      }
+    ]
+  },
+  "frontier": [],
+  "cutoffs": [],
+  "attempted_candidates": {
+    "selected_actions": [
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "constructor",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "openai",
+          "generator_version": "typed-v2",
+          "candidate_id": "98bf596d17f4d3975a3d6d7fd8854f9454101049e8982effa3a33ba95eae7fd9"
+        },
+        "outcome": "advanced",
+        "child_node": "n1",
+        "step_status": "advanced",
+        "reused_probe": true,
+        "diagnostics": []
+      }
+    ],
+    "applicability_probes": [
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "constructor",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "openai",
+          "generator_version": "typed-v2",
+          "candidate_id": "98bf596d17f4d3975a3d6d7fd8854f9454101049e8982effa3a33ba95eae7fd9"
+        },
+        "outcome": "advanced",
+        "diagnostics": []
+      },
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "decide",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "b0a1545275a929605b4d60a083d2bc9b922aaf1598b5992b65026c94486728aa"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "Expected type must not contain free variables\n  (∀ (x y : H), x ∈ f.range ∧ y ∈ f.range → x * y = y * x) ↔ ∀ (x y : G), x * y * x⁻¹ * y⁻¹ ∈ f.ker\n\nHint: Use the `+revert` option to automatically clean up and revert free variables"
+        ]
+      },
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "simp_only",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [
+            "addOrderOf_eq_iff",
+            "Nat.zero_lt_succ"
+          ],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "b13f650a25584d90e566fe32dbd2e2e841813345e1c3150cd1ef2b957fb2e0cb"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "`simp` made no progress"
+        ]
+      },
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "apply",
+          "goal_id": "g0",
+          "lemma": "addOrderOf_eq_iff",
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "635da7159055972607e2fa4ab01cfd5c2e2480263a8e7bdf3d6d0721350f1fd9"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "Tactic `apply` failed: could not unify the conclusion of `@addOrderOf_eq_iff`\n  addOrderOf ?x = ?n ↔ ?n • ?x = 0 ∧ ∀ m < ?n, 0 < m → m • ?x ≠ 0\nwith the goal\n  (∀ (x y : H), x ∈ f.range ∧ y ∈ f.range → x * y = y * x) ↔ ∀ (x y : G), x * y * x⁻¹ * y⁻¹ ∈ f.ker\n\nNote: The full type of `@addOrderOf_eq_iff` is\n  ∀ {G : Type ?u.49} [inst : AddMonoid G] {x : G} {n : ℕ},\n    0 < n → (addOrderOf x = n ↔ n • x = 0 ∧ ∀ m < n, 0 < m → m • x ≠ 0)\n\nG H : Type\ninst✝¹ : Group G\ninst✝ : Group H\nf : G →* H\n⊢ (∀ (x y : H), x ∈ f.range ∧ y ∈ f.range → x * y = y * x) ↔ ∀ (x y : G), x * y * x⁻¹ * y⁻¹ ∈ f.ker"
+        ]
+      },
+      {
+        "parent_node": "n1",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "decide",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "b0a1545275a929605b4d60a083d2bc9b922aaf1598b5992b65026c94486728aa"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "Expected type must not contain free variables\n  (∀ (x y : H), x ∈ f.range ∧ y ∈ f.range → x * y = y * x) → ∀ (x y : G), x * y * x⁻¹ * y⁻¹ ∈ f.ker\n\nHint: Use the `+revert` option to automatically clean up and revert free variables"
+        ]
+      },
+      {
+        "parent_node": "n1",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "decide",
+          "goal_id": "g1",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "a4fb05495b2d5812bd30c01e8b7356efae2c895133b840856c9be9a894c05c87"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "Expected type must not contain free variables\n  (∀ (x y : G), x * y * x⁻¹ * y⁻¹ ∈ f.ker) → ∀ (x y : H), x ∈ f.range ∧ y ∈ f.range → x * y = y * x\n\nHint: Use the `+revert` option to automatically clean up and revert free variables"
+        ]
+      },
+      {
+        "parent_node": "n1",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "simp_only",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [
+            "Nat.zero_lt_succ",
+            "addOrderOf_eq_iff"
+          ],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "9d5702121b07b3df290eb095eb14bf52149f014a8c517cac097328499ba27d3e"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "`simp` made no progress"
+        ]
+      },
+      {
+        "parent_node": "n1",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "simp_only",
+          "goal_id": "g1",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [
+            "Nat.zero_lt_succ",
+            "addOrderOf_eq_iff"
+          ],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "5e9be24d115660e49b7f3a256b3766430ec2d2c10007d5447dc0ab985015fd82"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "`simp` made no progress"
+        ]
+      }
+    ]
+  }
+}

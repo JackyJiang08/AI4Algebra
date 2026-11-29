@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "task_id": "fatem-58",
+  "lean_name": "AI4Algebra.FATE.p58",
+  "statement_digest": "b15f3ecb9b563eb83098c1fd2fc6263b566b4f5dd4d6d490af82621ad61bee4c",
+  "episode_id": "fatem-api-pilot-20261129-fatem-58",
+  "mode": "best_first",
+  "policy_name": "ddqn_retrieval",
+  "status": "budget_exhausted",
+  "reason": "probe_limit",
+  "diagnostics": [],
+  "budget": {
+    "limits": {
+      "schema_version": 1,
+      "max_depth": 3,
+      "max_nodes": 3,
+      "max_candidates": 8,
+      "max_steps": 12,
+      "step_timeout_seconds": 150.0,
+      "task_timeout_seconds": 540.0,
+      "max_input_tokens": 4096,
+      "max_output_tokens": 1536
+    },
+    "reasons": [
+      "probe_limit"
+    ],
+    "work": {
+      "schema_version": 1,
+      "opens": 1,
+      "nodes_expanded": 2,
+      "generation_calls": 2,
+      "continuation_generations": 0,
+      "probe_calls": 8,
+      "action_calls": 0,
+      "recovery_calls": 0,
+      "reused_probes": 1,
+      "selected_actions": 1,
+      "verifier_calls": 0,
+      "provider_requests": 1,
+      "token_count_requests": 1,
+      "elapsed_seconds": 226.51040360000025
+    },
+    "step_calls": 8,
+    "remaining_step_calls": 4
+  },
+  "last_observation": {
+    "node_id": "n1",
+    "depth": 1,
+    "state_digest": "1c0bc8879ea9c594f60c5a27820b1623dc89adb275686e1c38a30602c1e57bfd",
+    "prefix_digest": "0cfa46639aec5130e90913464f3faee741a784a3f3d4d8206dcc58f0e0050000",
+    "path_tactics": [
+      {
+        "schema_version": 1,
+        "operation": "constructor",
+        "goal_id": "g0",
+        "lemma": null,
+        "local_id": null,
+        "arguments": [],
+        "direction": "forward",
+        "location": null,
+        "simp_lemmas": [],
+        "provenance": "openai",
+        "generator_version": "typed-v2",
+        "candidate_id": "98bf596d17f4d3975a3d6d7fd8854f9454101049e8982effa3a33ba95eae7fd9"
+      }
+    ],
+    "unresolved_goals": [
+      {
+        "goal_id": "g0",
+        "target": "(f ^ 2) ?w ≠ ?w ∧ ∀ ⦃y : Fin n⦄, (f ^ 2) y ≠ y → (f ^ 2).SameCycle ?w y",
+        "hypotheses": [
+          {
+            "local_id": "l0",
+            "binder_kind": "explicit",
+            "name": "n",
+            "type_text": "ℕ"
+          },
+          {
+            "local_id": "l1",
+            "binder_kind": "explicit",
+            "name": "f",
+            "type_text": "Equiv.Perm (Fin n)"
+          },
+          {
+            "local_id": "l2",
+            "binder_kind": "explicit",
+            "name": "cyc",
+            "type_text": "f.IsCycle"
+          },
+          {
+            "local_id": "l3",
+            "binder_kind": "explicit",
+            "name": "oddcyc",
+            "type_text": "Odd (orderOf f)"
+          }
+        ]
+      },
+      {
+        "goal_id": "g1",
+        "target": "Fin n",
+        "hypotheses": [
+          {
+            "local_id": "l0",
+            "binder_kind": "explicit",
+            "name": "n",
+            "type_text": "ℕ"
+          },
+          {
+            "local_id": "l1",
+            "binder_kind": "explicit",
+            "name": "f",
+            "type_text": "Equiv.Perm (Fin n)"
+          },
+          {
+            "local_id": "l2",
+            "binder_kind": "explicit",
+            "name": "cyc",
+            "type_text": "f.IsCycle"
+          },
+          {
+            "local_id": "l3",
+            "binder_kind": "explicit",
+            "name": "oddcyc",
+            "type_text": "Odd (orderOf f)"
+          }
+        ]
+      }
+    ]
+  },
+  "last_visited": {
+    "node_id": "n1",
+    "depth": 1,
+    "state_digest": "1c0bc8879ea9c594f60c5a27820b1623dc89adb275686e1c38a30602c1e57bfd",
+    "prefix_digest": "0cfa46639aec5130e90913464f3faee741a784a3f3d4d8206dcc58f0e0050000",
+    "path_tactics": [
+      {
+        "schema_version": 1,
+        "operation": "constructor",
+        "goal_id": "g0",
+        "lemma": null,
+        "local_id": null,
+        "arguments": [],
+        "direction": "forward",
+        "location": null,
+        "simp_lemmas": [],
+        "provenance": "openai",
+        "generator_version": "typed-v2",
+        "candidate_id": "98bf596d17f4d3975a3d6d7fd8854f9454101049e8982effa3a33ba95eae7fd9"
+      }
+    ],
+    "unresolved_goals": [
+      {
+        "goal_id": "g0",
+        "target": "(f ^ 2) ?w ≠ ?w ∧ ∀ ⦃y : Fin n⦄, (f ^ 2) y ≠ y → (f ^ 2).SameCycle ?w y",
+        "hypotheses": [
+          {
+            "local_id": "l0",
+            "binder_kind": "explicit",
+            "name": "n",
+            "type_text": "ℕ"
+          },
+          {
+            "local_id": "l1",
+            "binder_kind": "explicit",
+            "name": "f",
+            "type_text": "Equiv.Perm (Fin n)"
+          },
+          {
+            "local_id": "l2",
+            "binder_kind": "explicit",
+            "name": "cyc",
+            "type_text": "f.IsCycle"
+          },
+          {
+            "local_id": "l3",
+            "binder_kind": "explicit",
+            "name": "oddcyc",
+            "type_text": "Odd (orderOf f)"
+          }
+        ]
+      },
+      {
+        "goal_id": "g1",
+        "target": "Fin n",
+        "hypotheses": [
+          {
+            "local_id": "l0",
+            "binder_kind": "explicit",
+            "name": "n",
+            "type_text": "ℕ"
+          },
+          {
+            "local_id": "l1",
+            "binder_kind": "explicit",
+            "name": "f",
+            "type_text": "Equiv.Perm (Fin n)"
+          },
+          {
+            "local_id": "l2",
+            "binder_kind": "explicit",
+            "name": "cyc",
+            "type_text": "f.IsCycle"
+          },
+          {
+            "local_id": "l3",
+            "binder_kind": "explicit",
+            "name": "oddcyc",
+            "type_text": "Odd (orderOf f)"
+          }
+        ]
+      }
+    ]
+  },
+  "frontier": [],
+  "cutoffs": [],
+  "attempted_candidates": {
+    "selected_actions": [
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "constructor",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "openai",
+          "generator_version": "typed-v2",
+          "candidate_id": "98bf596d17f4d3975a3d6d7fd8854f9454101049e8982effa3a33ba95eae7fd9"
+        },
+        "outcome": "advanced",
+        "child_node": "n1",
+        "step_status": "advanced",
+        "reused_probe": true,
+        "diagnostics": []
+      }
+    ],
+    "applicability_probes": [
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "constructor",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "openai",
+          "generator_version": "typed-v2",
+          "candidate_id": "98bf596d17f4d3975a3d6d7fd8854f9454101049e8982effa3a33ba95eae7fd9"
+        },
+        "outcome": "advanced",
+        "diagnostics": []
+      },
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "decide",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "b0a1545275a929605b4d60a083d2bc9b922aaf1598b5992b65026c94486728aa"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "Expected type must not contain free variables\n  (f ^ 2).IsCycle\n\nHint: Use the `+revert` option to automatically clean up and revert free variables"
+        ]
+      },
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "simp_only",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [
+            "Nat.zero_lt_succ",
+            "addOrderOf_eq_iff"
+          ],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "9d5702121b07b3df290eb095eb14bf52149f014a8c517cac097328499ba27d3e"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "`simp` made no progress"
+        ]
+      },
+      {
+        "parent_node": "n0",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "assumption",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "3d8c948329b92d5c30f84c310b8cc7225e51901585baec7e053d2dfae6ace3a1"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "Tactic `assumption` failed\n\nn : ℕ\nf : Equiv.Perm (Fin n)\ncyc : f.IsCycle\noddcyc : Odd (orderOf f)\n⊢ (f ^ 2).IsCycle"
+        ]
+      },
+      {
+        "parent_node": "n1",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "decide",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "b0a1545275a929605b4d60a083d2bc9b922aaf1598b5992b65026c94486728aa"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "Expected type must not contain metavariables\n  (f ^ 2) ?w ≠ ?w ∧ ∀ ⦃y : Fin n⦄, (f ^ 2) y ≠ y → (f ^ 2).SameCycle ?w y"
+        ]
+      },
+      {
+        "parent_node": "n1",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "decide",
+          "goal_id": "g1",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "a4fb05495b2d5812bd30c01e8b7356efae2c895133b840856c9be9a894c05c87"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "Expected type must not contain free variables\n  Fin n\n\nHint: Use the `+revert` option to automatically clean up and revert free variables"
+        ]
+      },
+      {
+        "parent_node": "n1",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "simp_only",
+          "goal_id": "g0",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [
+            "Nat.zero_lt_succ",
+            "addOrderOf_eq_iff"
+          ],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "9d5702121b07b3df290eb095eb14bf52149f014a8c517cac097328499ba27d3e"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "`simp` made no progress"
+        ]
+      },
+      {
+        "parent_node": "n1",
+        "candidate": {
+          "schema_version": 1,
+          "operation": "simp_only",
+          "goal_id": "g1",
+          "lemma": null,
+          "local_id": null,
+          "arguments": [],
+          "direction": "forward",
+          "location": null,
+          "simp_lemmas": [
+            "Nat.zero_lt_succ",
+            "addOrderOf_eq_iff"
+          ],
+          "provenance": "deterministic",
+          "generator_version": "typed-v2",
+          "candidate_id": "5e9be24d115660e49b7f3a256b3766430ec2d2c10007d5447dc0ab985015fd82"
+        },
+        "outcome": "rejected",
+        "diagnostics": [
+          "`simp` made no progress"
+        ]
+      }
+    ]
+  }
+}
